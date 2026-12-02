@@ -1,13 +1,13 @@
 {
   "server_online": true,
   "message": "Servicio funcionando correctamente.",
-  "notice_enabled": false,
-  "notice_level": "yellow",
-  "notice_id": "aviso-20261114-1834",
-  "notice_title": "Nueva actualización de SERIES!",
-  "notice_text": "Para continuar utilizando Xuper es necesario actualizar la versión ya disponible en catalogo. Puede ingresar en \"Aplicaciones\" o directamente en \"ajustes-buscar actualizaciones\".  Muchas gracias!!",
-  "notice_updated": "14/11/2026 18:34",
-  "notice_until": "15/11/2026 00:34",
+  "notice_enabled": true,
+  "notice_level": "red",
+  "notice_id": "aviso-20261202-1951",
+  "notice_title": "Caida general de TV DIGITAL",
+  "notice_text": "Nuevamente el servicio se encuentra con un bloqueo masivo de Canales, La actualización funciono solo unos minutos, lamentamos los inconvenientes y esperamos una comunicación oficial del proveedor para determinar  los pasos a seguir. \nTodos los usuarios conocemos los riesgos de estas aplicaciones  y confiamos en una pronta solución. Desde ya gracias por la comprensión",
+  "notice_updated": "02/12/2026 19:57",
+  "notice_until": "",
   "notice_show_once": true,
   "apps": [
     {
