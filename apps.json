@@ -7,11 +7,11 @@
       "description": "Canales en vivo",
       "package": "com.example.tvplusdos",
       "version": "2.3",
-      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/tv-digital-2.3.apk",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/tv-digital-2.3-parche.apk",
       "category": "tv",
       "recommended": false,
       "required": true,
-      "sha256": "d8f1153459f68065364cdb6d6c42ec8c84544a1a67a48ff74fe3acc651c08f48"
+      "sha256": "c2abb157c94c08c77e05d5ecf20308632f8e355f84626be01fb8469a9b3f5e82"
     },
     {
       "id": "series",
