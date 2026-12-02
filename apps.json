@@ -18,12 +18,12 @@
       "name": "Series",
       "description": "Películas y series",
       "package": "com.android.mgstxNF",
-      "version": "4.35.1",
-      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/XuperTv-NF-v4.35.1-ModByNF.apk",
+      "version": "4.35.2",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/XuperTv-NF-v4.35.2-ModByNF.apk",
       "category": "series",
       "recommended": false,
       "required": true,
-      "sha256": "0b76f3891d858fa55b9ad6fffef4f47a4cdeee910f036d6b3322287130b9b333",
+      "sha256": "c4ad7904ce2aea5feb779ce22ae700ec25bb56c307500ea03a1a32c26599b689",
       "uninstall_first": true
     },
     {
