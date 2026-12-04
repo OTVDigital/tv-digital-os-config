@@ -1,12 +1,12 @@
 {
   "server_online": true,
   "message": "Servicio funcionando correctamente.",
-  "notice_enabled": false,
-  "notice_level": "red",
-  "notice_id": "aviso-20261202-1951",
-  "notice_title": "Caida general de TV DIGITAL",
-  "notice_text": "Nuevamente el servicio se encuentra con un bloqueo masivo de Canales, La actualización funciono solo unos minutos, lamentamos los inconvenientes y esperamos una comunicación oficial del proveedor para determinar  los pasos a seguir. \nTodos los usuarios conocemos los riesgos de estas aplicaciones  y confiamos en una pronta solución. Desde ya gracias por la comprensión",
-  "notice_updated": "02/12/2026 22:49",
+  "notice_enabled": true,
+  "notice_level": "yellow",
+  "notice_id": "aviso-20261204-1923",
+  "notice_title": "Problemas con Xuper tv",
+  "notice_text": "El servicio de Series (Xuper TV) se dio de baja momentáneamente. En unos días debería salir una versión nueva y más estable. Mientras tanto, desde OTV Digital te acercamos una app alternativa para ver series y películas: entrá a SERIES y tocá Instalar.",
+  "notice_updated": "04/12/2026 19:34",
   "notice_until": "",
   "notice_show_once": true,
   "apps": [
