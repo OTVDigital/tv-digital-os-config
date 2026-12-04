@@ -19,14 +19,14 @@
       "id": "series",
       "name": "Series",
       "description": "Películas y series",
-      "package": "com.android.mgstxNF",
-      "version": "4.35.2",
-      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/XuperTv-NF-v4.35.2-ModByNF.apk",
+      "package": "com.dpsteam.filmplus",
+      "version": "1.4.7",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/FilmPlus-v1.4.7-ModByNF.apk",
       "category": "series",
       "recommended": false,
       "required": true,
-      "sha256": "c4ad7904ce2aea5feb779ce22ae700ec25bb56c307500ea03a1a32c26599b689",
-      "uninstall_first": true
+      "sha256": "903ddb060c73798313dde63a0c93834b1f73fac6cb4d441c864b456191fbb3f6",
+      "signer_sha256": "366fa8f1a4e4e9037bbda4b21b3bec9b6112eff96bfdc53dc4b49207f3f2cbac"
     },
     {
       "id": "videos",
