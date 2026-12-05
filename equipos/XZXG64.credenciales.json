@@ -4,7 +4,7 @@
   "cifrado": "AES-GCM",
   "kdf": "PBKDF2-SHA256",
   "iteraciones": 310000,
-  "sal": "6yQe5TsoLMMGzdpwhZ0EFg==",
-  "iv": "jrEQBW5oy03xnele",
-  "datos": "kCBXLMFx0+ZwidxESS6x+k1+bg7jep8gKmyYSUjux3E147SRdLOJOShSzvEvDTXR7f2BUvWh3/zPteMVjjtjpbdWJc5g4lgxaA=="
+  "sal": "F+b0RHa+4E+mSJUHLvOc4g==",
+  "iv": "x5lJZo49KistGTLS",
+  "datos": "VogOCtBAl/jYIELP6tREeVWJiRrQpZYWZEsvfAyLM1FUoM74FKXE12R32L+VdrIogwPsx5RehyFfXMOQPJcjWwkt8JkiA55RoQ=="
 }
