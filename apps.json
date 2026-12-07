@@ -64,12 +64,12 @@
       "name": "OTV Digital OS",
       "description": "Sistema del equipo",
       "package": "com.tvdigital.os",
-      "version": "1.0.37",
-      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/TVDigitalOS_v1.0.37.apk",
+      "version": "1.0.38",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/TVDigitalOS_v1.0.38.apk",
       "category": "sistema",
       "recommended": false,
       "required": true,
-      "sha256": "4fef7c6522be5352c1843cbfc0f5b3ada468d2b5cb42287f015f3f3ad99d9b15"
+      "sha256": "38ba00eb105503b3165f301128c75dc003c77eab723ef178c62c0f6c65db69f7"
     }
   ]
 }
