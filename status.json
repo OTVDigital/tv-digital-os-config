@@ -1,12 +1,12 @@
 {
   "server_online": true,
   "message": "Servicio funcionando correctamente.",
-  "notice_enabled": true,
+  "notice_enabled": false,
   "notice_level": "yellow",
-  "notice_id": "aviso-20261204-1923",
+  "notice_id": "aviso-20261207-1121",
   "notice_title": "Problemas con Xuper tv",
   "notice_text": "El servicio de Series (Xuper TV) se dio de baja momentáneamente. En unos días debería salir una versión nueva y más estable. Mientras tanto, desde OTV Digital te acercamos una app alternativa para ver series y películas: entrá a SERIES y tocá Instalar.",
-  "notice_updated": "04/12/2026 19:34",
+  "notice_updated": "07/12/2026 11:23",
   "notice_until": "",
   "notice_show_once": true,
   "apps": [
