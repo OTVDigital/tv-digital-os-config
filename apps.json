@@ -33,12 +33,12 @@
       "name": "SmartTube",
       "description": "Videos en línea",
       "package": "org.smarttube.stable",
-      "version": "32.56",
-      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/SmartTube_stable_32.56_armeabi-v7a.apk",
+      "version": "32.80",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/SmartTube_stable_32.80.apk",
       "category": "videos",
       "recommended": false,
       "required": false,
-      "sha256": "d2e9bc90b95aa6232fbf647e63003ccb9051d1aad53531c103aa997e443457b6",
+      "sha256": "a91a1412dc43a2ae4fd2a1ab836fcbb9a0196cf45df17d3ee5d69ef491a4f28a",
       "exclude_models": [
         "p291"
       ]
