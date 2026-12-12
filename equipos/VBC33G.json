@@ -1,0 +1,18 @@
+{
+  "apps": [
+    {
+      "id": "stella",
+      "name": "Stella TV",
+      "description": "Fútbol (demo)",
+      "package": "com.android.app.stella.tv",
+      "version": "26.9.6",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/StellaTv_26.9.6_80916.apk",
+      "category": "tv",
+      "recommended": false,
+      "required": false,
+      "sha256": "38fe57c9b2ebc82403fe51cd235e1cb6475789500530a4934a6cced12e7b73e5",
+      "signer_sha256": "cbe970cca9fab0ccae13c2965c4f22dfbeabed202f3ccf0f49e96b673044fbeb",
+      "auto_install": true
+    }
+  ]
+}
