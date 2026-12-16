@@ -23,7 +23,7 @@
     {
       "id": "xupertv",
       "name": "Xuper TV",
-      "description": "Series y películas por Xuper",
+      "description": "Versión alternativa: puede demorar o tener algún problema al conectar. Tené paciencia.",
       "package": "com.saltamontes.app",
       "version": "1.6",
       "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/XuperTV-VPN-flota-v1.6.apk",
