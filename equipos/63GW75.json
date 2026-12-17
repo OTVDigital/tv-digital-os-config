@@ -1,0 +1,12 @@
+{
+  "notice_enabled": false,
+  "apps": [
+    {
+      "id": "series",
+      "name": "Series",
+      "package": "com.dpsteam.filmplus",
+      "version": "1.4.7",
+      "remove": true
+    }
+  ]
+}
