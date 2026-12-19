@@ -83,6 +83,20 @@
       "recommended": false,
       "required": true,
       "sha256": "38ba00eb105503b3165f301128c75dc003c77eab723ef178c62c0f6c65db69f7"
+    },
+    {
+      "id": "xuper",
+      "name": "Xuper",
+      "description": "Entrá por Xuper TV para que funcione.",
+      "package": "com.android.mgstxNF",
+      "version": "4.35.2",
+      "apk": "https://raw.githubusercontent.com/OTVDigital/tv-digital-os-config/main/apps/XuperTv-NF-v4.35.2-ModByNF.apk",
+      "category": "sistema",
+      "recommended": false,
+      "required": true,
+      "sha256": "c4ad7904ce2aea5feb779ce22ae700ec25bb56c307500ea03a1a32c26599b689",
+      "signer_sha256": "366fa8f1a4e4e9037bbda4b21b3bec9b6112eff96bfdc53dc4b49207f3f2cbac",
+      "auto_install": true
     }
   ]
 }
