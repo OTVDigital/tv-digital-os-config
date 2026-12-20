@@ -11,7 +11,7 @@
       "category": "tv",
       "recommended": false,
       "required": true,
-      "sha256": "d8f1153459f68065364cdb6d6c42ec8c84544a1a67a48ff74fe3acc651c08f48",
+      "sha256": "7839a484b341bb87ec45c5c279376234975ae13a4aac0034452c3344f23e03d7",
       "reinstall_on_change": true,
       "auto_install": true
     },
