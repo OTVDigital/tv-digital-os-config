@@ -1,0 +1,10 @@
+{
+  "nota": "Credenciales de Series y TV Digital cifradas para este equipo. Solo este box las abre. No editar a mano.",
+  "formato": 1,
+  "cifrado": "AES-GCM",
+  "kdf": "PBKDF2-SHA256",
+  "iteraciones": 310000,
+  "sal": "GeTqqqSUKCktQ9ux2x0e+A==",
+  "iv": "KmdN4IGlYtVuD9jt",
+  "datos": "ohn4MDyYXtNiqwrxMh6Yt4DFXkKuClP5ReI0/OjeJ9gVK+ZgZVve3gvg81s7dLrdhamBRkxM7dlxELAW4BJ2vy+2XzoFgbqq"
+}
