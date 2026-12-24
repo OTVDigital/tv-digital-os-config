@@ -1,13 +1,13 @@
 {
   "server_online": true,
   "message": "Servicio funcionando correctamente.",
-  "notice_enabled": true,
+  "notice_enabled": false,
   "notice_level": "yellow",
-  "notice_id": "aviso-20261218-2332",
+  "notice_id": "aviso-20261224-1902",
   "notice_title": "Version Alternativa de Xuper tv",
   "notice_text": "Está disponible una versión alternativa de Xuper. Instala todas las actualizaciones que figuran en tu equipo y luego permití la conexión VPN. Recordá que es una versión alternativa y puede tener algunos fallos, por eso mantenemos la app de Film Plus.",
-  "notice_updated": "18/12/2026 23:38",
-  "notice_until": "19/12/2026 23:38",
+  "notice_updated": "24/12/2026 19:04",
+  "notice_until": "25/12/2026 19:04",
   "notice_show_once": true,
   "apps": [
     {
