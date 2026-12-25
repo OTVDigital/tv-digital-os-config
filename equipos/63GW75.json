@@ -7,6 +7,27 @@
       "package": "com.dpsteam.filmplus",
       "version": "1.4.7",
       "remove": true
+    },
+    {
+      "id": "xuper",
+      "name": "Xuper",
+      "package": "com.android.mgstxNF",
+      "version": "4.35.2",
+      "remove": true
+    },
+    {
+      "id": "xupertv",
+      "name": "Xuper TV",
+      "package": "com.saltamontes.app",
+      "version": "1.6",
+      "remove": true
+    },
+    {
+      "id": "tv",
+      "name": "TV Digital",
+      "package": "com.example.tvplusdos",
+      "version": "2.3",
+      "remove": true
     }
   ]
 }
